@@ -49,7 +49,7 @@ window.FAMILY_SEED = (() => {
     }),
     m("vijaya", "Vijaya M", "F", "Paternal aunt", { father: "muthusamy", mother: "venkatammal", spouse: "krishnan_v" }),
     m("santhi", "Santhi M", "F", "Paternal aunt", { father: "muthusamy", mother: "venkatammal", spouse: "sekar" }),
-    m("saravana", "Saravana M", "M", "Paternal uncle", { father: "muthusamy", mother: "venkatammal", spouse: "shasmitha" }),
+    m("saravana", "Saravana M", "M", "Paternal uncle", { father: "muthusamy", mother: "venkatammal", spouse: "Sharmila" }),
     m("sakthi", "P. Bagyasakthi", "F", "Maternal aunt", { father: "ramaraj", mother: "rukumani", spouse: "prabhu" }),
     m("munisevari", "R. Munisuresh", "M", "Maternal uncle", { father: "ramaraj", mother: "rukumani", spouse: "smaltha" }),
 
