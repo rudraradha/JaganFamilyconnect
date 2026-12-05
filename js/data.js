@@ -68,7 +68,7 @@ window.FAMILY_SEED = (() => {
       edu: "BE Mechanical - Saveetha Engineering College, Chennai (77%, Distinction)\n" +
            "HSC (Group 1) - Nazareth Matriculation Higher Secondary School, Avadi, Chennai (93%)\n" +
            "SSLC (Matric) - Nazareth Matriculation Higher Secondary School, Avadi, Chennai (83%)",
-      occ: "Head - Maintenance, Projects and Operational Excellence (FLSmidth, Chennai & Rajasthan)",
+      occ: "Head - Maintenance, Projects and Operational Excellence , Jhonson Electric",
       work: "Jhonson Electric",
       career: "FLSmidth, Chennai & Rajasthan\nHSI Automotives, Chennai\nDelphi-TVS Diesel Systems, Chennai\nIFB Industries, Bangalore\nESAB India, Chennai",
       travel: "France, Italy, Switzerland - Delphi-TVS Diesel Systems\nJapan - IFB Industries\nThailand - ESAB India",
