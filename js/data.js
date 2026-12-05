@@ -152,9 +152,9 @@ window.FAMILY_SEED = (() => {
     n("pithika", "Pithika", "F", "Kavitha's daughter", { father: "ramesh", mother: "kavitha" }),
     n("raghav", "Raghav", "M", "Sheela's son", { father: "balaji", mother: "sheela" }),
     n("jashwanth", "Jashwanth", "M", "Sheela's son", { father: "balaji", mother: "sheela" }),
-    n("shasmitha", "Shasmitha", "F", "Aunt (Saravana's wife)", { spouse: "saravana" }),
-    n("gowrishankar", "Gowrishankar", "M", "Cousin", { father: "saravana", mother: "shasmitha" }),
-    n("nitish", "Nitish", "M", "Cousin", { father: "saravana", mother: "shasmitha" }),
+    n("Sharmila", "Sharmila", "F", "Aunt (Saravana's wife)", { spouse: "saravana" }),
+    n("gowrishankar", "Gowrishankar", "M", "Cousin", { father: "saravana", mother: "Sharmila" }),
+    n("nitish", "Nitish", "M", "Cousin", { father: "saravana", mother: "Sharmila" }),
 
     /* -- Ramaraj + Rukumani (maternal side): Bagyasakthi's and Munisuresh's families -- */
     n("prabhu", "S.P. Prabhu", "M", "Uncle (Bagyasakthi's husband)", { spouse: "sakthi" }),
