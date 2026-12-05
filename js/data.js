@@ -49,7 +49,7 @@ window.FAMILY_SEED = (() => {
     }),
     m("vijaya", "Vijaya M", "F", "Paternal aunt", { father: "muthusamy", mother: "venkatammal", spouse: "krishnan_v" }),
     m("santhi", "Santhi M", "F", "Paternal aunt", { father: "muthusamy", mother: "venkatammal", spouse: "sekar" }),
-    m("saravana", "Saravana M", "M", "Paternal uncle", { father: "muthusamy", mother: "venkatammal", spouse: "Sharmila" }),
+    m("saravana", "Saravana M", "M", "Paternal uncle", { father: "muthusamy", mother: "venkatammal", spouse: "shasmitha" }),
     m("sakthi", "P. Bagyasakthi", "F", "Maternal aunt", { father: "ramaraj", mother: "rukumani", spouse: "prabhu" }),
     m("munisevari", "R. Munisuresh", "M", "Maternal uncle", { father: "ramaraj", mother: "rukumani", spouse: "smaltha" }),
 
@@ -152,9 +152,9 @@ window.FAMILY_SEED = (() => {
     n("pithika", "Pithika", "F", "Kavitha's daughter", { father: "ramesh", mother: "kavitha" }),
     n("raghav", "Raghav", "M", "Sheela's son", { father: "balaji", mother: "sheela" }),
     n("jashwanth", "Jashwanth", "M", "Sheela's son", { father: "balaji", mother: "sheela" }),
-    n("Sharmila", "Sharmila", "F", "Aunt (Saravana's wife)", { spouse: "saravana" }),
-    n("gowrishankar", "Gowrishankar", "M", "Cousin", { father: "saravana", mother: "Sharmila" }),
-    n("nitish", "Nitish", "M", "Cousin", { father: "saravana", mother: "Sharmila" }),
+    n("shasmitha", "Sharmila", "F", "Aunt (Saravana's wife)", { spouse: "saravana" }),
+    n("gowrishankar", "Gowrishankar", "M", "Cousin", { father: "saravana", mother: "shasmitha" }),
+    n("nitish", "Nitish", "M", "Cousin", { father: "saravana", mother: "shasmitha" }),
 
     /* -- Ramaraj + Rukumani (maternal side): Bagyasakthi's and Munisuresh's families -- */
     n("prabhu", "S.P. Prabhu", "M", "Uncle (Bagyasakthi's husband)", { spouse: "sakthi" }),
@@ -308,7 +308,7 @@ window.FAMILY_SEED = (() => {
 
   return {
     version: 1,
-    treeRev: 8,    /* bump when members are added/changed here: browsers merge the new people in without touching existing edits */
+    treeRev: 9,    /* bump when members are added/changed here: browsers merge the new people in without touching existing edits */
     patch: [       /* one-time corrections applied only if the stored value is still the old one */
       ...PHOTOS.filter((id) => !REFRESHED.includes(id)).map((id) => ({ id, k: "photo", from: "", to: "assets/images/people/" + id + ".jpg" })),
       ...REFRESHED.map((id) => ({ id, k: "photo", from: "assets/images/people/" + id + ".jpg", to: "assets/images/people/" + id + ".jpg?v=2" })),
@@ -321,6 +321,7 @@ window.FAMILY_SEED = (() => {
       { id: "munusamy", k: "name", from: "Munusamy", to: "Munusamy Naidu" },
       { id: "smaltha", k: "name", from: "Na. Smaltha", to: "Narmadha" },
       { id: "nora", k: "name", from: "Nora", to: "Monashree" },
+      { id: "shasmitha", k: "name", from: "Shasmitha", to: "Sharmila" },
     ],
     eventsRev: 1,  /* bump to replace every stored event with the list above (one time per browser) */
     baseData: 3,   /* bump to re-offer example data to browsers that only hold earlier example data */
